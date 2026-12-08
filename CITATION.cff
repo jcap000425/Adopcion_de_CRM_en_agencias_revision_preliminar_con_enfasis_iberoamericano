@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. Por favor si usas este repositorio, cíteme adecuadamente"
+authors:
+  - family-names: "Aguila Pérez"
+    given-names: "José Carlos"
+    orcid: "https://orcid.org/0009-0005-4914-558X" # Muy recomendado
+title: "Adopción de CRM en agencias: revisión preliminar con énfasis iberoamericano"
+version: 1.0.0
+doi: 10.5281/zenodo.XXXXXXX # El DOI Zenodo
+date-released: 2026-12-08
