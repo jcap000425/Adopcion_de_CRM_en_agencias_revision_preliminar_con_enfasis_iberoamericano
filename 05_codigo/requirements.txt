@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy
+matplotlib>=3.7
+networkx>=3.0
+openpyxl
+pillow
+python-docx>=1.0

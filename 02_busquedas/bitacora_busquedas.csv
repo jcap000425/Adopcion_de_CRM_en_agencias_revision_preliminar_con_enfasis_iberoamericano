@@ -1,0 +1,33 @@
+﻿id,fecha,repositorio_objetivo,cadena_o_accion,modo_o_herramienta,nota
+Q01,2026-11-27/28,Web general,Ariza 2025 CRM travel agencies Colombia barriers adoption,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q02,2026-11-27/28,Web general,Özgener İraz 2006 Customer relationship management in small–medium enterprises: The case of Turkish tourism industry Tourism Management,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q03,2026-11-27/28,Web general (prensa sectorial),Hosteltur 2025 70% agencias de viajes sin CRM España,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q04,2026-11-27/28,Web general,CRM adoption small and medium enterprises systematic literature review barriers facilitators,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q05,2026-11-27/28,Web general,customer relationship management travel agencies empirical study adoption performance,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q06,2026-11-27/28,Web general,Nguyen Waring 2013 adoption of CRM technology in SMEs empirical study JSBED,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q07,2026-11-27/28,Web general,Di Renzo (2024) CRM implementación factor humano innovación sistémico,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q08,2026-11-27/28,Web general,Di Renzo (2024) CRM customer relationship management personas objetivos estructura sistémica,extended,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q09,2026-11-27/28,Web general,Payne Frow 2005 A strategic framework for customer relationship management Journal of Marketing,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q10,2026-11-27/28,Web general,Reinartz Krafft Hoyer 2004 CRM process measurement impact on performance,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q11,2026-11-27/28,Web general,Ramdani Chevers Williams SMEs adoption of enterprise applications TOE 2013,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q12,2026-11-27/28,Web general,artificial intelligence customer relationship management tourism hospitality systematic review 2025,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q13,2026-11-27/28,Web general,CRM performance measurement indicators retention lifetime value NPS hospitality tourism SMEs,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q14,2026-11-27/28,Web general,Magno Cassia Ugolini marketing performance assessment systems travel agencies IJCHM 2017,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q15,2026-11-27/28,Web general,Page 2021 PRISMA 2020 statement BMJ n71,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q16,2026-11-27/28,Web general,revistas de turismo en español indexadas Scopus Cuadernos de Turismo PASOS Estudios y Perspectivas en Turismo,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q17,2026-11-27/28,Web general,Journal of Hospitality and Tourism Technology scope CiteScore quartile,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q18,2026-11-27/28,Web general,Tourism Review Emerald impact factor acceptance rate,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q19,2026-11-27/28,Web general,digital transformation tourism SMEs barriers digital skills resistance to change systematic review,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q20,2026-11-27/28,SciELO (vía buscador web),CRM agencias de viajes gestión de relaciones con clientes scielo,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q21,2026-11-27/28,Dialnet / repositorios (vía buscador web),gestión de relaciones con el cliente calidad de la relación lealtad agencias de viajes minoristas ecuaciones estructurales,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q22,2026-11-27/28,Redalyc (vía buscador web),redalyc agencias de viajes CRM adopción pymes turismo barreras tecnología,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q23,2026-11-27/28,Web general (RDU UNAM),Revista Digital Universitaria 2019 vol 20 núm 3 hoteles clientes TIC CRM pymes,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q24,2026-11-27/28,Dialnet (vía buscador web),Tecnología y enfoque a clientes de valor como estrategias del CRM pymes hoteleras Perú,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q25,2026-11-27/28,Dialnet / Eumed (vía buscador web),estrategia de marketing CRM fidelización KAPITAL TOURS agencia de viajes Ecuador,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q26,2026-11-27/28,Latindex / MIAR / catálogos (vía buscador web),Latindex catálogo revista Análisis Turístico AECIT indexada,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+Q27,2026-11-27/28,Web general (PRISMA-ScR),Tricco 2018 PRISMA-ScR Annals of Internal Medicine 169 467-473,standard,Reconstruida del historial de la sesión; recuentos totales por consulta no registrados
+F01,2026-11-27/28,Editorial Inderscience,Lectura de página del artículo de Ariza Effer et al. (2025),web_fetch,
+F02,2026-11-27/28,Preprints.org,Lectura del preprint Nethanani et al. (2024),web_fetch,
+F03,2026-11-27/28,Revista Digital Universitaria (UNAM),Intento de lectura (devolvió archivo binario; descartado),web_fetch,
+F04,2026-11-27/28,Revista JAAUTH (Egipto),Lectura del artículo de Abdel Warith (2014),web_fetch,
+F05,2026-11-27/28,Springer (artículo sobre estrategia digital en PYMES turísticas),Intento de lectura (error de cliente; sin datos; descartado),web_fetch,

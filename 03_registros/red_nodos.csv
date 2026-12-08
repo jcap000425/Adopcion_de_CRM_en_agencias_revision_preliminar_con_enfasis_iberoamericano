@@ -1,0 +1,20 @@
+﻿codigo,etiqueta,definicion,n_estudios,n_iberoamerica,n_nivelA,anio_medio,cluster,fuerza_total
+B1,Financiera,"Barrera financiera (presupuesto, recursos, tiempo)",5,2,3,2018.8,1,22
+B2,Dirección,"Barrera de dirección (compromiso, percepción)",4,0,1,2014.5,2,11
+B3,Comunicación/empleados,Barrera de comunicación y participación de empleados,3,0,1,2008.0,2,12
+B4,Habilidades digitales,Barrera de habilidades digitales,5,2,2,2020.4,1,19
+B5,Datos e integración,"Barrera de datos, integración y seguridad",6,3,2,2024.8333333333333,1,16
+B6,Resistencia al cambio,Resistencia al cambio,2,0,1,2019.5,1,7
+B7,Estrategia,Falta de estrategia y planificación,5,1,3,2018.8,1,22
+B8,Contexto sectorial,Contexto sectorial,2,0,2,2015.5,1,7
+B9,Entorno/oferta,Entorno y oferta tecnológica,2,1,2,2019.5,1,13
+V-TEC,Tecnología,Variables de tecnología,6,3,2,2022.5,1,15
+V-ORG,Organización,Variables de organización,5,2,2,2016.4,2,20
+V-CAP,Capacidades humanas,Capacidades humanas,4,1,1,2017.25,3,15
+V-ENT,Entorno,Variables de entorno,3,1,1,2018.3333333333333,1,3
+V-PROC,Proceso CRM,Proceso CRM,4,1,2,2010.25,3,9
+V-IA,CRM con IA,CRM con IA/analítica avanzada,6,0,1,2025.5,3,7
+I1,Adopción/uso,Indicadores de adopción y uso,6,3,2,2019.5,2,22
+I2,Proceso relacional,Indicadores de proceso relacional,2,1,1,2009.0,3,3
+I3,Resultado cliente,Indicadores de resultado en el cliente,10,5,2,2020.9,3,5
+I4,Resultado económico,Indicadores de resultado económico,5,0,4,2012.6,2,12

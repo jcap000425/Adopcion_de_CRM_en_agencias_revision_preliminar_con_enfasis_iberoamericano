@@ -1,0 +1,23 @@
+﻿item,descripcion_breve,seccion_en_el_articulo,estado
+1,Identificar como revisión de alcance,Título,Cumple
+2,Resumen estructurado,Resumen,Cumple
+3,Justificación,Introducción,Cumple
+4,Objetivos y pregunta,Introducción,Cumple
+5,Protocolo y registro,2.1 (no registrado),Parcial
+6,Criterios de elegibilidad,2.3,Cumple
+7,Fuentes de información (con fechas),2.2 y bitácora,Parcial (sin acceso nativo)
+8,Estrategia de búsqueda,2.2 y Anexo A,Parcial
+9,Selección de fuentes,2.4,Parcial (un revisor)
+10,Proceso de charting,2.5,Cumple
+11,Ítems de datos,2.5 y codebook,Cumple
+12,Apreciación crítica (opcional),2.5 (niveles A/B/C),Parcial
+13,Síntesis de resultados,2.6,Cumple
+14,Selección de fuentes (resultados),3.1 y Figura 1,Cumple
+15,Características de las fuentes,3.2 y Tabla 1,Cumple
+16,Apreciación crítica dentro de fuentes,3.2,Parcial
+17,Resultados de fuentes individuales,Tabla 1 y CSV,Cumple
+18,Síntesis de resultados,3.3 a 3.8,Cumple
+19,Resumen de la evidencia,4.1,Cumple
+20,Limitaciones,4.4,Cumple
+21,Conclusiones,5,Cumple
+22,Financiación,Declaraciones,Pendiente de completar por el autor

@@ -1,0 +1,13 @@
+PROTOCOLO (revisión de alcance preliminar; reportado según PRISMA-ScR)
+Título: Barreras, variables e indicadores para la adopción de CRM en agencias de viajes PYMES
+Fecha: 2026-11-28. Estado: preliminar
+
+1. Pregunta: ¿qué barreras, variables e indicadores se reportan en la literatura sobre adopción y medición de CRM en agencias de viajes y PYMES turísticas, con énfasis en fuentes iberoamericanas?
+2. Concepto: adopción, implementación, barreras y medición de CRM. Contexto: agencias de viajes y PYMES turísticas o de servicios. Tipos de fuente: estudios empíricos, revisiones, trabajos conceptuales e informes institucionales (nivel C).
+3. Elegibilidad: 2004–2026; español, inglés, portugués; se excluyen documentos comerciales de proveedores, tesis de grado de caso único y fuentes sin datos bibliográficos verificables.
+4. Fuentes previstas: SciELO, Dialnet, Redalyc, Latindex (directorio), Lens.org, OpenAlex, CORE, DOAJ, EBSCO (si hay acceso).
+5. Fuentes efectivamente usadas en esta versión: buscador web general con consultas dirigidas a esos repositorios; páginas de editoriales y repositorios institucionales. No hubo acceso nativo a EBSCO ni a Scopus o Web of Science
+6. Selección y charting: un solo revisor (el redactor); ficha de datos en estudios_incluidos.csv y matriz_codificacion.csv.
+7. Niveles de evidencia: A empírico revisado por pares en turismo/agencias; B empírico o revisión en PYMES u hospitalidad, o conceptual de referencia; C literatura gris, preprint, prensa, informe institucional o propuesta sin validación.
+8. Síntesis: codificación en 18 conceptos (9 barreras, 5 bloques de variables, 4 niveles de indicadores); análisis de coocurrencia de conceptos codificados.
+9. Cambios al protocolo: ver bitacora de decisiones en README.

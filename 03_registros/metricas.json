@@ -1,0 +1,300 @@
+{
+  "n_incluidos": 37,
+  "por_nivel": {
+    "B": 19,
+    "A": 11,
+    "C": 7
+  },
+  "por_region": {
+    "No determinada": 15,
+    "Otras regiones": 11,
+    "Iberoamérica": 11
+  },
+  "por_sector": {
+    "Agencias de viajes": 7,
+    "PYMES generales": 5,
+    "PYMES turísticas": 4,
+    "PYMES hoteleras": 3,
+    "Hoteles": 3,
+    "CRM general": 3,
+    "Empresas en general": 2,
+    "Hoteles, agencias y TTOO": 1,
+    "Revisión general": 1,
+    "Turismo": 1,
+    "Turismo y hospitalidad": 1,
+    "Operadora/agencia": 1,
+    "PYMES turísticas (incl. agencias)": 1,
+    "Sector turismo": 1,
+    "Servicios turísticos (Umrah)": 1,
+    "Multisectorial (incl. viajes)": 1,
+    "Start-ups (PYMES)": 1
+  },
+  "por_anio": {
+    "2004": 1,
+    "2005": 1,
+    "2006": 1,
+    "2013": 2,
+    "2014": 4,
+    "2015": 1,
+    "2017": 5,
+    "2018": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 3,
+    "2025": 11,
+    "2026": 3
+  },
+  "por_pais": {
+    "n/d": 15,
+    "España": 5,
+    "Italia": 2,
+    "México": 2,
+    "EE. UU.": 2,
+    "Sudáfrica": 2,
+    "Ecuador": 2,
+    "Colombia": 1,
+    "Egipto": 1,
+    "Malasia": 1,
+    "Vietnam": 1,
+    "Turquía": 1,
+    "Filipinas": 1,
+    "Brasil": 1
+  },
+  "n_agencias_de_viajes": 9,
+  "n_registros_examinados": 963,
+  "decisiones": {
+    "Excluido": 898,
+    "Incluido": 37,
+    "Pendiente": 28
+  },
+  "conteo_conceptos": {
+    "B1": 5,
+    "B2": 4,
+    "B3": 3,
+    "B4": 5,
+    "B5": 6,
+    "B6": 2,
+    "B7": 5,
+    "B8": 2,
+    "B9": 2,
+    "V-TEC": 6,
+    "V-ORG": 5,
+    "V-CAP": 4,
+    "V-ENT": 3,
+    "V-PROC": 4,
+    "V-IA": 6,
+    "I1": 6,
+    "I2": 2,
+    "I3": 10,
+    "I4": 5
+  },
+  "conteo_iberoamerica": {
+    "B1": 2,
+    "B2": 0,
+    "B3": 0,
+    "B4": 2,
+    "B5": 3,
+    "B6": 0,
+    "B7": 1,
+    "B8": 0,
+    "B9": 1,
+    "V-TEC": 3,
+    "V-ORG": 2,
+    "V-CAP": 1,
+    "V-ENT": 1,
+    "V-PROC": 1,
+    "V-IA": 0,
+    "I1": 3,
+    "I2": 1,
+    "I3": 5,
+    "I4": 0
+  },
+  "conteo_nivelA": {
+    "B1": 3,
+    "B2": 1,
+    "B3": 1,
+    "B4": 2,
+    "B5": 2,
+    "B6": 1,
+    "B7": 3,
+    "B8": 2,
+    "B9": 2,
+    "V-TEC": 2,
+    "V-ORG": 2,
+    "V-CAP": 1,
+    "V-ENT": 1,
+    "V-PROC": 2,
+    "V-IA": 1,
+    "I1": 2,
+    "I2": 1,
+    "I3": 2,
+    "I4": 4
+  },
+  "anio_medio": {
+    "B1": 2018.8,
+    "B2": 2014.5,
+    "B3": 2008.0,
+    "B4": 2020.4,
+    "B5": 2024.8333333333333,
+    "B6": 2019.5,
+    "B7": 2018.8,
+    "B8": 2015.5,
+    "B9": 2019.5,
+    "V-TEC": 2022.5,
+    "V-ORG": 2016.4,
+    "V-CAP": 2017.25,
+    "V-ENT": 2018.3333333333333,
+    "V-PROC": 2010.25,
+    "V-IA": 2025.5,
+    "I1": 2019.5,
+    "I2": 2009.0,
+    "I3": 2020.9,
+    "I4": 2012.6
+  },
+  "n_nodos": 19,
+  "n_aristas": 83,
+  "densidad_red": 0.485,
+  "n_clusters": 3,
+  "clusters": {
+    "1": [
+      "B1",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9",
+      "V-ENT",
+      "V-TEC"
+    ],
+    "2": [
+      "B2",
+      "B3",
+      "I1",
+      "I4",
+      "V-ORG"
+    ],
+    "3": [
+      "I2",
+      "I3",
+      "V-CAP",
+      "V-IA",
+      "V-PROC"
+    ]
+  },
+  "top_pares": [
+    [
+      "B5",
+      "V-TEC",
+      4
+    ],
+    [
+      "B1",
+      "B4",
+      3
+    ],
+    [
+      "B1",
+      "V-ORG",
+      3
+    ],
+    [
+      "B2",
+      "V-ORG",
+      3
+    ],
+    [
+      "B4",
+      "V-ORG",
+      3
+    ],
+    [
+      "V-ORG",
+      "I1",
+      3
+    ],
+    [
+      "B1",
+      "B5",
+      2
+    ],
+    [
+      "B1",
+      "B6",
+      2
+    ]
+  ],
+  "conceptos_por_estudio_media": 2.3,
+  "estudios_sin_codigos": 4,
+  "flujo": {
+    "n_nativas": 1067,
+    "n_fase_previa": 59,
+    "n_total_identificado": 1126,
+    "n_duplicados": 163,
+    "n_unicos": 963,
+    "n_candidatos_etapa1": 150,
+    "n_excluidos": 898,
+    "n_pendientes": 28,
+    "n_incluidos": 37
+  },
+  "rendimiento_por_fuente": [
+    {
+      "fuente": "Lens.org",
+      "recuperados": 871,
+      "candidatos_etapa1": 138,
+      "incluidos_o_pendientes": 10,
+      "rendimiento_pct": 1.1
+    },
+    {
+      "fuente": "Redalyc",
+      "recuperados": 48,
+      "candidatos_etapa1": 1,
+      "incluidos_o_pendientes": 6,
+      "rendimiento_pct": 12.5
+    },
+    {
+      "fuente": "Dialnet",
+      "recuperados": 41,
+      "candidatos_etapa1": 5,
+      "incluidos_o_pendientes": 12,
+      "rendimiento_pct": 29.3
+    },
+    {
+      "fuente": "CORE",
+      "recuperados": 39,
+      "candidatos_etapa1": 0,
+      "incluidos_o_pendientes": 0,
+      "rendimiento_pct": 0.0
+    },
+    {
+      "fuente": "SciELO",
+      "recuperados": 32,
+      "candidatos_etapa1": 0,
+      "incluidos_o_pendientes": 1,
+      "rendimiento_pct": 3.1
+    },
+    {
+      "fuente": "Google Scholar",
+      "recuperados": 26,
+      "candidatos_etapa1": 6,
+      "incluidos_o_pendientes": 2,
+      "rendimiento_pct": 7.7
+    },
+    {
+      "fuente": "DOAJ",
+      "recuperados": 5,
+      "candidatos_etapa1": 0,
+      "incluidos_o_pendientes": 1,
+      "rendimiento_pct": 20.0
+    },
+    {
+      "fuente": "Latindex",
+      "recuperados": 5,
+      "candidatos_etapa1": 0,
+      "incluidos_o_pendientes": 0,
+      "rendimiento_pct": 0.0
+    }
+  ]
+}

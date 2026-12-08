@@ -1,0 +1,20 @@
+﻿codigo,definicion
+B1,"Barrera financiera (presupuesto, recursos, tiempo)"
+B2,"Barrera de dirección (compromiso, percepción)"
+B3,Barrera de comunicación y participación de empleados
+B4,Barrera de habilidades digitales
+B5,"Barrera de datos, integración y seguridad"
+B6,Resistencia al cambio
+B7,Falta de estrategia y planificación
+B8,Contexto sectorial
+B9,Entorno y oferta tecnológica
+V-TEC,Variables de tecnología
+V-ORG,Variables de organización
+V-CAP,Capacidades humanas
+V-ENT,Variables de entorno
+V-PROC,Proceso CRM
+V-IA,CRM con IA/analítica avanzada
+I1,Indicadores de adopción y uso
+I2,Indicadores de proceso relacional
+I3,Indicadores de resultado en el cliente
+I4,Indicadores de resultado económico

@@ -1,0 +1,12 @@
+﻿repositorio,url,idiomas,consulta_ejecutada,n_resultados,estado,fecha_ejecucion,filtros,archivo_exportado
+EBSCO,https://search.ebscohost.com,Inglés + español,(sin ejecutar),—,No consultado (sin acceso),,,
+SciELO,https://search.scielo.org,ES/PT/EN,gestión de relaciones con los clientes AND agencias de viajes OR operadores turísticos; consulta reducida: solo CRM / gestión de relaciones con los clientes,27 (+5 consulta reducida),Ejecutada por el autor; se redujo la consulta porque con más términos no devolvía resultados,,,
+Dialnet,https://dialnet.unirioja.es,Español,CRM; agencias de viajes; gestión de relaciones con los clientes AND agencias de viajes,5; 36 en archivo (37 reportado),Ejecutada por el autor,,,
+Redalyc,https://www.redalyc.org,ES/PT,"gestión de relaciones con los clientes, agencias de viajes, barreras, adopción",48,Ejecutada por el autor,,,
+Latindex,https://www.latindex.org,Español,gestión de relaciones con los clientes,5,Ejecutada por el autor; baja utilidad para extraer artículos,,,
+Lens.org,https://www.lens.org,Inglés,customer relationship management AND travel agencies AND adoption AND indicators AND CRM AND loyalty AND barriers,871,Ejecutada por el autor; precisión baja: se recomienda cadena más corta (ver Anexo A),,,
+OpenAlex,https://openalex.org,Inglés,"customer RM, travel agencies, adoption",37 reportado; solo facetas en el CSV,"Ejecutada; falta re-exportar los registros (título, autores, año, DOI)",,,
+CORE,https://core.ac.uk,Inglés,customer relationships management AND travel agencies AND adoption AND indicator,29 reportado; 39 en archivo,Ejecutada por el autor,,,
+DOAJ,https://doaj.org,Inglés,customer relationships management AND travel agencies,5,Ejecutada por el autor,,,
+Google Scholar,https://scholar.google.com,ES,gestión de relaciones con los clientes y agencias de viajes y CRM y adopción y indicadores y barreras y lealtad y fidelización y marketing relacional y transición y iberoamérica,26,Ejecutada por el autor (complemento; literatura gris),,,
+Scopus / Web of Science,—,—,(sin acceso),—,No consultados; fuera del alcance de esta versión,,,
